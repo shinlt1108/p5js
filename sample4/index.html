@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>프로젝트 4 - p5.js</title>
+
+    <!-- p5.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+    <script src="sketch.js"></script>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Pretendard", sans-serif;
+            background: linear-gradient(135deg, #dfe9f3 0%, #ffffff 100%);
+            color: #333;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 36px;
+            font-weight: 700;
+            color: #222;
+        }
+
+        header p {
+            font-size: 18px;
+            color: #555;
+        }
+
+        #canvas-container {
+            margin: 30px auto;
+            width: fit-content;
+            padding: 25px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+        }
+
+        a.back-link {
+            display: inline-block;
+            margin: 20px auto;
+            padding: 10px 18px;
+            text-decoration: none;
+            font-size: 16px;
+            color: white;
+            background: #1f4f99;
+            border-radius: 8px;
+            transition: 0.25s;
+        }
+
+        a.back-link:hover {
+            background: #163b73;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-bottom: 20px;
+            color: #777;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>프로젝트 4</h1>
+        <p>이 프로젝트는 다양한 기본 도형을 사용하여 만든 추상화에 여러 움직임을 부여하였습니다.</p>
+    </header>
+
+    <!-- 캔버스가 들어가는 깔끔한 상자 -->
+    <div id="canvas-container"></div>
+
+    <!-- 뒤로 가기 -->
+    <div style="text-align:center;">
+        <a class="back-link" href="../index.html">← 작품 목록으로 돌아가기</a>
+    </div>
+
+    <footer>
+        © 20251794 신정흠 p5.js 포트폴리오
+    </footer>
+
+</body>
+</html>
+
